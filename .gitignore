@@ -1,4 +1,4 @@
 *.exe
 *.dat
 *.obj
-.gemini/
+*.o
